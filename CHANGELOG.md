@@ -1,5 +1,15 @@
 # Changelog
 
+## 6.0.1 (2025-09-04)
+
+Full Changelog: [v6.0.0...v6.0.1](https://github.com/cloudflare/cloudflare-go/compare/v6.0.0...v6.0.1)
+
+### Bug Fixes
+
+* correctly handle sending multipart/form-data requests with JSON ([98bbcaa](https://github.com/cloudflare/cloudflare-go/commit/98bbcaa1be2d9d5f6c621a96eaa8b9f1df75d297))
+* remove null from release please manifest ([e3d2798](https://github.com/cloudflare/cloudflare-go/commit/e3d2798b229c3a8a2c0f9d079263f4d6b2524955))
+* use release please annotations on more places ([63ded25](https://github.com/cloudflare/cloudflare-go/commit/63ded25e9f14851eeb77c9ead21018d5528ff98e))
+
 ## 6.0.0 (2025-08-29)
 
 Full Changelog: [v5.1.0...v6.0.0](https://github.com/cloudflare/cloudflare-go/compare/v5.1.0...v6.0.0)
